@@ -50,6 +50,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
         </script>
     </body>
 </html>
+
+
 ```
 
 ## OUTPUT
